@@ -1,0 +1,25 @@
+name: KillEvent
+version: '${version}'
+main: ru.javaroot.KillEvent
+api-version: '1.16'
+description: Настраиваемый ивент на убийство цели с наградами и BossBar
+author: JavaRoot
+softdepend:
+  - LuckPerms
+  - PlayerPoints
+  - PlaceholderAPI
+commands:
+  killevent:
+    description: Управление ивентом на убийство цели
+    aliases:
+      - killevents
+permissions:
+  killevent.admin:
+    description: Управление KillEvent
+    default: op
+  killevent.events:
+    description: Просмотр истории KillEvent
+    default: op
+  killevent.bypass:
+    description: Игнорирование блокировки команд активной целью
+    default: op
