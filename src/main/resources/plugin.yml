@@ -2,7 +2,7 @@ name: KillEvent
 version: '${version}'
 main: ru.javaroot.KillEvent
 api-version: '1.16'
-description: Настраиваемый ивент на убийство цели с наградами и BossBar
+description: хуйня какая то, дс javaroot
 author: JavaRoot
 softdepend:
   - LuckPerms
