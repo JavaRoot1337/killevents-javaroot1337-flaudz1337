@@ -1,4 +1,3 @@
-// class helped by friend who programmer
 package ru.javaroot.storage;
 
 import java.io.File;
