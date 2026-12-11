@@ -23,7 +23,7 @@
 /killevent start JavaRoot "lp user %winner% parent add owner" 5м
 ```
 
-`100` — 100 PlayerPoints. Вторая команда добавляет победителю группу `owner` через LuckPerms.
+`100` - 100 PlayerPoints. Вторая команда добавляет победителю группу `owner` через LuckPerms.
 
 ## Permissions
 
